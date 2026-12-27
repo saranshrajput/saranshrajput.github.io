@@ -1,9 +1,98 @@
-<!doctype html>
-<html>
-  <head>
-    <title>This is the title of the webpage!</title>
-  </head>
-  <body>
-    <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p>
-  </body>
-</html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saransh Rajput</title>
+<meta name="claude:search" content="Personal portfolio site of Saransh Rajput, a senior backend engineer who builds agentic AI systems. A metro-style map links to each project: AI agents, high-volume messaging, a booking engine with benchmark bars, and a group trip tracker. White ground with red, blue and amber lines.">
+<meta name="description" content="Saransh Rajput is a senior backend engineer and tech lead in Bengaluru who builds production AI agents and high-volume event-driven systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#0b0b0c,#f3f4f6);--soft:light-dark(#4a4d55,#b3b8c2);--rule:light-dark(#d9dbe0,#30353f);--red:light-dark(#e6261f,#ff5a52);--blue:light-dark(#0a5cff,#5b93ff);--amber:#ffb400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}h1,h2,h3{font-weight:800;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,52px);max-width:20ch}h2{font-size:clamp(28px,3.2vw,40px)}h3{font-size:24px}
+a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-bottom:36px}nav b{font-weight:800;font-size:19px;margin-right:auto}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+.lede{font-size:clamp(18px,1.7vw,21px);max-width:60ch;margin-top:18px;color:var(--soft)}
+.top{padding-top:16px;padding-bottom:24px}
+.map{display:block;width:100%;height:auto;margin-top:20px}.map text{fill:var(--ink);font:600 19px Figtree,system-ui,sans-serif}.map .z{fill:var(--soft);font-size:17px;font-weight:400}
+.map path{fill:none;stroke-width:16;stroke-linejoin:round;stroke-linecap:round}.map circle{fill:var(--bg);stroke:var(--ink);stroke-width:5}.map a:hover text{text-decoration:underline}
+.stops{display:none;list-style:none;padding:0;margin-top:28px}
+.stops li{border-left:12px solid var(--c);padding:0 0 0 22px;position:relative}.stops li::before{content:"";position:absolute;left:-17px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:5px solid var(--ink);box-sizing:content-box;margin-left:0}
+.stops a{display:block;padding:8px 0;min-height:44px;font-weight:600;text-decoration:none}.stops span{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+@media(max-width:760px){.map{display:none}.stops{display:block}}
+.fill{background:var(--c);color:var(--t)}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 64px;margin-top:36px}
+.jobs p,.jobs ul{margin-top:12px;max-width:62ch}ul{padding-left:20px}li{margin-top:6px}.stops li{margin:0}
+.tech{font-weight:600;font-size:15px}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:520px;margin-inline:auto}.shots img{width:100%;height:auto;display:block;border-radius:18px;border:5px solid #0b0b0c}
+.bars{margin-top:32px;display:grid;gap:18px}.bars dt{font-weight:600}.bars dd{display:grid;grid-template-columns:minmax(0,1fr) 124px;gap:12px;align-items:center;margin-top:5px;font-size:15px}
+.bars i{display:block;height:16px;background:#0b0b0c;min-width:3px}.bars dd.n i{background:#e6261f}
+.note{font-size:15px;margin-top:18px;max-width:66ch}
+.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+@media(max-width:860px){.jobs,.two{grid-template-columns:minmax(0,1fr)}}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 40px;margin-top:28px}.skills p{margin-top:8px;color:var(--soft)}
+@media(max-width:860px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.skills{grid-template-columns:minmax(0,1fr)}}
+.path{margin-top:36px;border-top:1px solid var(--rule)}.path div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--rule)}.path dt{color:var(--soft)}@media(max-width:600px){.path div{grid-template-columns:minmax(0,1fr)}}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:20px;font-size:19px;font-weight:600}footer .links a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band top"><div class="in">
+<nav aria-label="Main"><b>Saransh Rajput</b><a href="#agents">AI agents</a><a href="#backend">Backend</a><a href="#booking">Code</a><a href="#contact">Contact</a></nav>
+<h1>I build AI agents and the backend systems that keep them running</h1>
+<p class="lede">Senior software engineer in Bengaluru with 5+ years in backend, now leading a team of four. I work in Go, Python and Node.js, from Kafka pipelines to LangGraph agents that work with merchants.</p>
+<svg class="map" viewBox="0 0 1200 400" role="group" aria-label="Map of projects. Each stop links to its section.">
+<g stroke="var(--rule)" stroke-width="2"><line x1="270" y1="20" x2="270" y2="380"/><line x1="880" y1="20" x2="880" y2="380"/></g>
+<text class="z" x="20" y="38">Dentsu, 2021–2023</text><text class="z" x="294" y="38">Justdial, 2023–now</text><text class="z" x="904" y="38">Own projects, 2026</text>
+<path stroke="var(--red)" d="M340 290L480 150H840"/><path stroke="var(--blue)" d="M20 290H1040"/><path stroke="var(--amber)" d="M980 90L1040 150V290"/>
+<a href="#backend"><circle cx="140" cy="290" r="13"/><text x="140" y="336" text-anchor="middle">UltraTech platform</text></a>
+<a href="#backend"><circle cx="470" cy="290" r="13"/><text x="470" y="336" text-anchor="middle">Campaigns platform</text></a>
+<a href="#backend"><circle cx="730" cy="290" r="13"/><text x="730" y="336" text-anchor="middle">WhatsApp messaging</text></a>
+<a href="#agents"><circle cx="540" cy="150" r="13"/><text x="540" y="116" text-anchor="middle">Sales agent</text></a>
+<a href="#agents"><circle cx="760" cy="150" r="13"/><text x="760" y="116" text-anchor="middle">Merchant Journey</text></a>
+<a href="#convoy"><circle cx="1040" cy="170" r="13"/><text x="1070" y="177">Convoy</text></a>
+<a href="#booking"><circle cx="1040" cy="290" r="19"/><text x="1040" y="342" text-anchor="middle">Booking engine</text></a>
+<text x="400" y="190" class="z" style="fill:var(--red);font-weight:600" text-anchor="end" dx="-20">AI agents</text><text x="20" y="266" class="z" style="fill:var(--blue);font-weight:600">Backend</text>
+</svg>
+<ul class="stops">
+<li style="--c:var(--red)"><a href="#agents">Merchant Journey<span>AI agents, Justdial</span></a></li><li style="--c:var(--red)"><a href="#agents">Sales agent<span>AI agents, Justdial</span></a></li>
+<li style="--c:var(--blue)"><a href="#backend">Campaigns platform<span>Backend, Justdial</span></a></li><li style="--c:var(--blue)"><a href="#backend">WhatsApp messaging<span>Backend, Justdial</span></a></li><li style="--c:var(--blue)"><a href="#backend">UltraTech platform<span>Backend, Dentsu</span></a></li>
+<li style="--c:var(--amber)"><a href="#booking">Booking engine<span>Own project</span></a></li><li style="--c:var(--amber)"><a href="#convoy">Convoy<span>Own project</span></a></li></ul>
+</div></header>
+
+<section id="agents" class="band fill" style="--c:#c91c16;--t:#fff"><div class="in"><h2>Agents that do a job, not just chat</h2>
+<div class="jobs"><article><h3>Merchant Journey</h3><p>A virtual relationship manager on WhatsApp that guides merchants through their journey on Justdial. I designed it end to end on LangGraph, and added Langfuse tracing so the team can see what each agent did and why.</p><p class="tech">LangGraph, Langfuse, WhatsApp</p></article>
+<article><h3>Goal-based sales agent</h3><p>A WhatsApp agent that engages vendors and books appointments. Separate agents handle lead discovery, competitor insights, scheduling and follow-ups. I designed it end to end and set up the evaluation pipelines that measure its quality.</p><p class="tech">LangGraph, RAG, evals, Langfuse</p></article></div></div></section>
+
+<section id="backend" class="band fill" style="--c:#0a4fdb;--t:#fff"><div class="in"><h2>Backends built for volume</h2>
+<div class="jobs three"><article><h3>Automation campaigns platform</h3><p>An event-driven platform at Justdial that sends customer communications at very large daily volume. I designed the Kafka-based system and built its campaign workflows and ML-driven targeting.</p><p class="tech">Kafka, event-driven services</p></article>
+<article><h3>Business WhatsApp messaging</h3><p>Backend systems that let businesses message customers from their own WhatsApp accounts, including onboarding and delivery pipelines.</p><p class="tech">Messaging, delivery pipelines</p></article>
+<article><h3>UltraTech home-building platform</h3><p>At Dentsu, I built microservices and AWS serverless backends for a platform serving 40,000+ users, along with its CI/CD pipelines.</p><p class="tech">AWS serverless, microservices, CI/CD</p></article></div></div></section>
+
+<section id="booking" class="band fill" style="--c:#ffb400;--t:#0b0b0c"><div class="in two"><div><h2>A booking engine that can’t double-book</h2>
+<p style="margin-top:16px;max-width:60ch">A home-services booking app with instant, scheduled and recurring visits. It began as a coding exercise, and I took it further to work through the hard parts.</p>
+<ul style="margin-top:14px;max-width:60ch"><li>A Postgres advisory lock per worker holds even when several app instances run at once.</li><li>Unpaid holds expire on their own, and a late payment re-checks the slot before charging.</li><li>Retrying a payment with the same key never charges twice.</li></ul>
+<dl class="bars" id="bars"></dl>
+<p class="note">Response times from a local benchmark with 3,000 workers and 9,000 bookings on Postgres 16. Built with AI assistance. <a href="https://github.com/saranshrajput/maid-booking-system">Read the code on GitHub</a></p></div>
+<figure class="shots"><img src="img/booking-home.jpg" width="585" height="968" alt="Booking app home screen with service tiles for cleaning, cooking, dishwashing and laundry"><img src="img/booking-details.jpg" width="585" height="968" alt="Booking app screen for choosing a date and duration"></figure></div></section>
+
+<section id="convoy" class="band"><div class="in"><h2>Convoy keeps a group trip together</h2>
+<div class="jobs"><div><p style="margin-top:0">A live map for friends driving in several cars. I forked an existing first version by <a href="https://github.com/sk72766">sk72766</a> and extended it with AI assistance. It runs on React Native, Express and Postgres.</p><p><a href="https://github.com/saranshrajput/travelapp/tree/feature/roadmap-phase-1-2">See the feature branch on GitHub</a></p></div>
+<ul style="margin-top:0"><li>SOS alerts that reach everyone on the trip</li><li>Location updates that slow down when the car stops, to save battery</li><li>Offline queueing, so lost signal doesn’t lose positions</li><li>Safe zones and warnings when someone goes off route</li><li>Opt-in trip replay, deleted seven days after the trip ends</li></ul></div></div></section>
+
+<section class="band" style="padding-top:0"><div class="in"><h2>Tools and background</h2>
+<div class="skills"><div><h3>Languages</h3><p>Go, Python, JavaScript (Node.js)</p></div><div><h3>AI systems</h3><p>LangGraph, LangChain, RAG, MCP, multi-agent workflows, evals, Langfuse</p></div><div><h3>Backend and data</h3><p>Kafka, Redis, MongoDB, MySQL, microservices</p></div><div><h3>Cloud</h3><p>AWS serverless, CI/CD</p></div></div>
+<dl class="path"><div><dt>Jan 2023 – present</dt><dd><b>Justdial</b>, Senior Software Engineer (SDE 2). Leads a team of four; team Best Performer award in multiple quarters.</dd></div><div><dt>Jun 2021 – Jan 2023</dt><dd><b>Dentsu</b>, Senior Software Engineer</dd></div><div><dt>2021</dt><dd><b>SRM University, Delhi NCR</b>, B.Tech in Computer Science</dd></div></dl></div></section>
+
+<footer id="contact" class="band fill" style="--c:#0b0b0c;--t:#fff"><div class="in"><h2>Get in touch</h2><div class="links"><a href="mailto:9999rajput@gmail.com">9999rajput@gmail.com</a><a href="https://www.linkedin.com/in/saransh-rajput-70795718b">LinkedIn</a><a href="https://github.com/saranshrajput">GitHub</a></div></div></footer>
+<script>{
+const rows=[['Search one area for a free slot',2479,45],['Search all areas for a free slot',12251,230],['Count free workers for a whole day',2030,148]];
+const bar=(ms,max,c,l)=>`<dd class="${c}"><i style="width:${ms/max*100}%"></i><span>${ms.toLocaleString('en-IN')} ms ${l}</span></dd>`;
+document.getElementById('bars').innerHTML=rows.map(([t,a,b])=>`<div><dt>${t}</dt>${bar(a,a,'','before')}${bar(b,a,'n','after')}</div>`).join('');
+}</script></body></html>
